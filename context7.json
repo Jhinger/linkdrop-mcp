@@ -1,0 +1,19 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Linkdrop",
+  "description": "Official MCP server and REST API v1 documentation for Linkdrop Schedule (9 social platforms), Flows (Instagram & Facebook Messenger DM automation), and Pages (link-in-bio builder).",
+  "folders": [
+    "docs"
+  ],
+  "excludeFiles": [
+    "LICENSE"
+  ],
+  "rules": [
+    "Connect via Streamable HTTP MCP at https://linkdrop.bio/mcp (OAuth 2.1 or Bearer API key) or REST API v1 at https://linkdrop.bio/api/v1.",
+    "Always look up account, set, flow, media, page, and component IDs using list endpoints before acting; never guess IDs.",
+    "Default to drafts when the user asks to prepare or suggest content; publish, schedule, or activate only when explicitly requested.",
+    "Pass a client-generated UUID as `id` on schedule_create_post, flows_create, and flows_create_quick so retries are idempotent.",
+    "Only include comment-trigger calls-to-action (such as 'Comment GUIDE') on Instagram and Facebook targets that have a matching `flowId`.",
+    "Call `flows_validate` until valid before `flows_create`, and call `pages_get_component_schema` before `pages_add_component`."
+  ]
+}

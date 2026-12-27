@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Jhinger/linkdrop-mcp",
+  "title": "Linkdrop",
+  "description": "Schedule posts across 9 platforms, build Instagram & Messenger DM flows, and edit link pages.",
+  "version": "1.0.0",
+  "websiteUrl": "https://linkdrop.bio",
+  "icons": [
+    {
+      "src": "https://linkdrop.bio/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Jhinger/linkdrop-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://linkdrop.bio/mcp"
+    }
+  ]
+}
